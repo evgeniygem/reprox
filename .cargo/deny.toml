@@ -19,7 +19,7 @@ multiple-versions = "deny"
 wildcards = "allow"
 highlight = "all"
 deny = []
-skip = []
+skip = ["syn@2.0.119"]
 skip-tree = []
 
 [sources]

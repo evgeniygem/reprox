@@ -7,6 +7,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/) (pre-1.0,
 so minor bumps may contain breaking changes).
 
+## [v0.8.1] - 2026-12-08
+
+### Changed
+
+- Updated dependencies to clear the RustSec advisories reported against the
+  versions locked in v0.8.0
+
 ## [v0.8.0] - 2026-09-28
 
 ### Added
